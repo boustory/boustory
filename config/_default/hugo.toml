@@ -1,0 +1,44 @@
+baseURL = "https://boustory.github.io/boustory/"
+theme = "gallery"
+copyright = "© boustory"
+defaultContentLanguage = "en"
+disableKinds = ["taxonomy"]
+enableRobotsTXT = true
+languageCode = "en"
+timeZone = "Europe/Berlin"
+timeout = "120s"
+title = "boustory"
+
+[params]
+  defaultTheme = "dark"
+  description = "Travel"
+  title = "boustory"
+  [params.author]
+    name = "boustory"
+  [params.socialIcons]
+    # no social links
+  [params.gallery]
+    #boxSpacing = 10
+    #targetRowHeight = 288
+    #targetRowHeightTolerance = 0.25
+
+[outputs]
+  home = ["HTML", "RSS"]
+  page = ["HTML"]
+  section = ["HTML"]
+
+[imaging]
+  quality = 75
+  resampleFilter = "CatmullRom"
+  [imaging.exif]
+    disableDate = false
+    disableLatLong = true
+    includeFields = "ImageDescription|Orientation"
+
+[module]
+  [module.hugoVersion]
+    min = "0.121.2"
+
+[services]
+  [services.rss]
+    limit = 100

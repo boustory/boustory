@@ -1,0 +1,15 @@
+public/
+resources/_gen/
+.hugo_build.lock
+.privacy-terms
+.idea/
+originals/
+*~
+*.swp
+
+# only prepared photos (001.jpg, 002.jpg, ...) may be committed
+content/**/*.[jJ][pP][gG]
+content/**/*.[jJ][pP][eE][gG]
+content/**/*.[pP][nN][gG]
+content/**/*.[hH][eE][iI][cC]
+!content/**/[0-9][0-9][0-9].jpg
