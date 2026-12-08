@@ -29,6 +29,8 @@ resources:
     title: ""
   - src: 013.jpg
     title: ""
+    params: 
+    cover: true
   - src: 014.jpg
     title: ""
   - src: 015.jpg

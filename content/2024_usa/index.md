@@ -1,7 +1,7 @@
 ---
 title: "2024_usa"
 date: 2026-12-03
-description: ""
+description: "USA in progress"
 resources:
   - src: 001.jpg
     title: "Las Vegas"
